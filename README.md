@@ -1,0 +1,1 @@
+Reads an NVMe device list from a file path argument, supports a -n dry-run flag, and renders spare capacity as a minimal ASCII bar chart.
