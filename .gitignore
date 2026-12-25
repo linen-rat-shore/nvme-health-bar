@@ -1,0 +1,6 @@
+# local ignores - linen-rat-shore
+.DS_Store
+*.swp
+.env.*.local
+.env
+data/
